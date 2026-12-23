@@ -1,0 +1,1 @@
+function e(e){try{let t=JSON.parse(localStorage.getItem(`courses/`+e)??`{}`);if(Array.isArray(t?.seen)&&typeof t.fragment==`string`)return{seen:t.seen.filter(e=>typeof e==`string`),fragment:t.fragment}}catch{}return{seen:[],fragment:``}}function t(e,t,n){try{localStorage.setItem(`courses/`+e,JSON.stringify({seen:[...n],fragment:t}))}catch{}}export{t as n,e as t};
